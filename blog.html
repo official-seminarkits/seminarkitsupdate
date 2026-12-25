@@ -1,0 +1,2367 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Blog dan Artikel - Seminarkits.id</title>
+  <meta name="description" content="Temukan wawasan terbaru, tips praktis, dan panduan pengadaan seputar vendor souvenir kantor, seminar kit, corporate gift, kalender duduk meja, hingga finishing cetak dari para pakar kami.">
+  
+  <link rel="canonical" href="https://seminarkits.id/blog">
+  <meta name="robots" content="index, follow">
+  
+  <!-- OpenGraph -->
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Blog dan Artikel - Seminarkits.id">
+  <meta property="og:description" content="Temukan wawasan terbaru seputar pengadaan souvenir kantor, seminar kit, corporate gift, dan souvenir promosi kantor bergaransi resmi.">
+  <meta property="og:url" content="https://seminarkits.id/blog">
+  <meta property="og:site_name" content="Seminarkits.id">
+  <meta property="og:image" content="https://seminarkits.id/assets/img/index/seminar-kit-custom.webp">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css?v=20260323" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css?v=20260323" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css?v=20260323" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css?v=20260323" rel="stylesheet">
+
+  <style>
+    /* Dark Theme Blog Layout matching Reference */
+    body.blog-page {
+      background-color: #062540 !important;
+      color: #cbd5e1;
+    }
+    
+    .blog-page .page-title {
+      background-color: #062540 !important;
+      padding: 100px 0 20px 0;
+      text-align: center;
+    }
+    
+    .blog-page .heading-title {
+      color: #ffffff !important;
+      font-size: 2.4rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+    
+    .blog-page .heading-subtitle {
+      color: #cbd5e1 !important;
+      font-size: 0.98rem;
+      max-width: 720px;
+      margin: 0 auto 20px auto;
+      line-height: 1.6;
+    }
+    
+    .blog-page .breadcrumbs {
+      padding: 0 0 20px 0;
+      background: transparent !important;
+    }
+    
+    .blog-page .breadcrumbs ol {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      justify-content: flex-start;
+      gap: 8px;
+      font-size: 0.88rem;
+    }
+    
+    .blog-page .breadcrumbs a {
+      color: #94a3b8;
+      text-decoration: none;
+    }
+    
+    .blog-page .breadcrumbs .separator {
+      color: #64748b;
+    }
+    
+    .blog-page .breadcrumbs .current {
+      color: #f1c232;
+      font-weight: 600;
+    }
+    
+    /* Blog Card Design */
+    .post-list-dark {
+      background-color: #062540 !important;
+      padding: 10px 0 80px 0;
+    }
+    
+    .blog-dark-card {
+      background: rgba(255, 255, 255, 0.04) !important;
+      border: 1px solid rgba(255, 255, 255, 0.12) !important;
+      border-radius: 12px !important;
+      padding: 18px !important;
+      display: flex !important;
+      flex-direction: column !important;
+      height: 100% !important;
+      transition: all 0.3s ease !important;
+    }
+    
+    .blog-dark-card:hover {
+      background: rgba(255, 255, 255, 0.08) !important;
+      border-color: rgba(241, 194, 50, 0.5) !important;
+      transform: translateY(-4px) !important;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35) !important;
+    }
+    
+    .blog-card-img-wrap {
+      width: 100%;
+      height: 220px;
+      border-radius: 8px;
+      overflow: hidden;
+      margin-bottom: 16px;
+      background-color: #0b3558;
+    }
+    
+    .blog-card-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    
+    .blog-dark-card:hover .blog-card-img-wrap img {
+      transform: scale(1.04);
+    }
+    
+    .blog-card-heading {
+      font-size: 1.15rem !important;
+      font-weight: 700 !important;
+      line-height: 1.4 !important;
+      margin-bottom: 10px !important;
+    }
+    
+    .blog-card-heading a {
+      color: #ffffff !important;
+      text-decoration: none !important;
+      transition: color 0.2s ease;
+    }
+    
+    .blog-card-heading a:hover {
+      color: #f1c232 !important;
+    }
+    
+    .blog-card-meta-list {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 0.82rem;
+      color: #94a3b8;
+      margin-bottom: 12px;
+      list-style: none;
+      padding: 0;
+    }
+    
+    .blog-card-meta-list li {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    
+    .blog-card-meta-list i {
+      color: #94a3b8;
+    }
+    
+    /* Golden Author Link */
+    .author-gold-link {
+      color: #f1c232 !important;
+      font-weight: 700 !important;
+      text-decoration: none !important;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    
+    .author-gold-link:hover {
+      color: #ffffff !important;
+      text-decoration: underline !important;
+    }
+    
+    .blog-card-paragraph {
+      font-size: 0.90rem !important;
+      color: #cbd5e1 !important;
+      line-height: 1.65 !important;
+      margin-bottom: 20px !important;
+      flex-grow: 1 !important;
+    }
+    
+    .btn-blog-read {
+      background-color: #f1c232 !important;
+      color: #062540 !important;
+      font-weight: 700 !important;
+      font-size: 0.85rem !important;
+      padding: 8px 18px !important;
+      border-radius: 5px !important;
+      text-decoration: none !important;
+      display: inline-block !important;
+      align-self: flex-start !important;
+      margin-top: auto !important;
+      transition: all 0.2s ease !important;
+      border: none !important;
+    }
+    
+    .btn-blog-read:hover {
+      background-color: #e5b320 !important;
+      color: #041627 !important;
+      box-shadow: 0 4px 12px rgba(241, 194, 50, 0.35) !important;
+      transform: translateY(-1px);
+    }
+
+    /* ================= Modern Interactive Blog Search Bar ================= */
+    .blog-search-wrapper {
+      max-width: 720px;
+      margin: 20px auto 0 auto;
+      text-align: left;
+    }
+    .blog-search-form {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(10, 64, 111, 0.45);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1.5px solid rgba(241, 194, 50, 0.35);
+      border-radius: 60px;
+      padding: 6px 7px 6px 20px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .blog-search-form:hover {
+      border-color: rgba(241, 194, 50, 0.6);
+      box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4), 0 0 15px rgba(241, 194, 50, 0.15);
+    }
+    .blog-search-form:focus-within {
+      background: rgba(10, 64, 111, 0.7);
+      border-color: #f1c232;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45), 0 0 25px rgba(241, 194, 50, 0.32);
+      transform: translateY(-2px);
+    }
+    .search-input-group {
+      display: flex;
+      align-items: center;
+      flex-grow: 1;
+      position: relative;
+      min-width: 0;
+    }
+    .search-input-group .search-icon {
+      color: #f1c232;
+      font-size: 1.15rem;
+      margin-right: 12px;
+      flex-shrink: 0;
+      transition: transform 0.3s ease;
+    }
+    .blog-search-form:focus-within .search-icon {
+      transform: scale(1.1);
+    }
+    .blog-search-input {
+      width: 100%;
+      background: transparent;
+      border: none;
+      outline: none;
+      color: #ffffff;
+      font-size: 0.98rem;
+      font-family: inherit;
+    }
+    .blog-search-input::placeholder {
+      color: #94a3b8;
+    }
+    .search-clear-btn {
+      background: transparent;
+      border: none;
+      color: #94a3b8;
+      font-size: 1.15rem;
+      padding: 0 6px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: color 0.2s ease, transform 0.2s ease;
+      line-height: 1;
+    }
+    .search-clear-btn:hover {
+      color: #f1c232;
+      transform: scale(1.15);
+    }
+    
+    /* Dynamic Glowing Search Button */
+    .blog-search-btn {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #fcd34d 0%, #f1c232 50%, #d99b0c 100%);
+      color: #062540;
+      font-family: var(--nav-font), sans-serif;
+      font-weight: 700;
+      font-size: 0.92rem;
+      letter-spacing: 0.3px;
+      border: none;
+      border-radius: 50px;
+      padding: 11px 24px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      flex-shrink: 0;
+      min-height: 44px;
+      box-shadow: 0 4px 16px rgba(241, 194, 50, 0.4);
+    }
+    .blog-search-btn i {
+      font-size: 1rem;
+      transition: transform 0.3s ease;
+    }
+    .blog-search-btn::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -80%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+      transform: skewX(-25deg);
+      transition: left 0.75s ease;
+    }
+    .blog-search-btn:hover::before {
+      left: 130%;
+    }
+    .blog-search-btn:hover {
+      background: linear-gradient(135deg, #fef08a 0%, #f1c232 50%, #eab308 100%);
+      transform: translateY(-2px) scale(1.02);
+      box-shadow: 0 8px 24px rgba(241, 194, 50, 0.55), 0 0 12px rgba(241, 194, 50, 0.35);
+      color: #031422;
+    }
+    .blog-search-btn:hover i {
+      transform: rotate(-12deg) scale(1.18);
+    }
+    .blog-search-btn:active {
+      transform: translateY(0) scale(0.98);
+      box-shadow: 0 2px 10px rgba(241, 194, 50, 0.35);
+    }
+
+    /* Search Result Status Badge */
+    .blog-search-status {
+      margin-top: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .status-badge {
+      background: rgba(241, 194, 50, 0.12);
+      border: 1px solid rgba(241, 194, 50, 0.35);
+      color: #ffffff;
+      padding: 5px 16px;
+      border-radius: 50px;
+      font-size: 0.86rem;
+    }
+    .status-badge strong {
+      color: #f1c232;
+    }
+    .status-reset-link {
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #94a3b8;
+      border-radius: 50px;
+      padding: 5px 14px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+    .status-reset-link:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: #f1c232;
+      color: #f1c232;
+    }
+
+    /* Fallback No-Results Box */
+    .blog-no-results {
+      padding: 60px 20px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px dashed rgba(255, 255, 255, 0.18);
+      border-radius: 12px;
+      margin: 10px 0 40px 0;
+    }
+    .blog-no-results .no-results-icon {
+      font-size: 3.2rem;
+      color: #f1c232;
+      margin-bottom: 14px;
+    }
+    .blog-no-results h3 {
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+    .blog-no-results p {
+      color: #cbd5e1;
+      font-size: 0.95rem;
+      max-width: 620px;
+      margin: 0 auto 22px auto;
+      line-height: 1.6;
+    }
+    .blog-no-results .btn-blog-read {
+      margin: 0 auto !important;
+      display: inline-block !important;
+    }
+
+    /* Mobile Responsive Adjustments */
+    @media (max-width: 768px) {
+      .blog-search-wrapper {
+        margin: 12px auto 0 auto;
+        padding: 0 4px;
+      }
+      .blog-search-form {
+        padding: 5px 6px 5px 16px;
+      }
+      .blog-search-input {
+        font-size: 0.92rem;
+      }
+      .blog-search-btn {
+        padding: 9px 18px;
+        font-size: 0.86rem;
+        min-height: 40px;
+      }
+    }
+    @media (max-width: 480px) {
+      .blog-search-form {
+        padding: 4px 5px 4px 14px;
+        gap: 6px;
+      }
+      .search-input-group .search-icon {
+        margin-right: 8px;
+        font-size: 1rem;
+      }
+      .blog-search-input {
+        font-size: 0.88rem;
+      }
+      .blog-search-btn {
+        padding: 8px 14px;
+        font-size: 0.82rem;
+        min-height: 38px;
+      }
+    }
+  </style>
+</head>
+
+<body class="blog-page">
+
+  <!-- ========== HEADER ========== -->
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="/" class="logo d-flex align-items-center me-auto me-xl-0">
+        <img src="assets/img/logo-seminar-kits.webp" alt="Logo Seminarkits.id" width="160" height="40" decoding="sync">
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="/">Beranda</a></li>
+          <li><a href="/tentang-kami">Tentang Kami</a></li>
+          <li><a href="/layanan">Layanan</a></li>
+          <li><a href="/katalog">Katalog</a></li>
+          <li><a href="/portofolio">Portofolio</a></li>
+          <li class="dropdown"><a href="/produk"><span>Produk</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="/produk/seminar-kit">Seminar Kit</a></li>
+              <li><a href="/produk/souvenir">Souvenir</a></li>
+              <li><a href="/produk/hampers">Hampers</a></li>
+              <li><a href="/produk/corporate-gift">Corporate Gift</a></li>
+              <li><a href="/produk/merchandise">Merchandise</a></li>
+              <li><a href="/produk/tumbler-custom">Tumbler Custom</a></li>
+              <li><a href="/produk/lanyard-custom">Lanyard Custom</a></li>
+              <li><a href="/produk/pulpen-promosi">Pulpen Promosi</a></li>
+              <li><a href="/produk/agenda-custom">Agenda Custom</a></li>
+              <li><a href="/produk/kalender-custom">Kalender Custom</a></li>
+            </ul>
+          </li>
+          <li><a href="/blog" class="active">Blog</a></li>
+          <li><a href="/galeri">Galeri</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="/minta-penawaran">Penawaran</a>
+
+    </div>
+  </header>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main class="main" id="main-content" role="main">
+
+    <!-- Page Title & Header -->
+    <section class="page-title">
+      <div class="container">
+        <h1 class="heading-title" data-aos="fade-up" data-aos-delay="100">Blog dan Artikel</h1>
+        <p class="heading-subtitle" data-aos="fade-up" data-aos-delay="150">
+          Temukan wawasan terbaru, tips praktis, dan tren industri seputar pengadaan vendor souvenir kantor, seminar kit, corporate gift, kalender cetak, hingga finishing percetakan bersama para praktisi kami.
+        </p>
+      </div>
+      <div class="container" data-aos="fade-up" data-aos-delay="200">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Beranda</a></li>
+            <li class="separator">/</li>
+            <li class="current" aria-current="page">Blog</li>
+          </ol>
+        </nav>
+      </div>
+
+      <!-- Blog Search Bar -->
+      <div class="container" data-aos="fade-up" data-aos-delay="250">
+        <div class="blog-search-wrapper">
+          <form id="blogSearchForm" class="blog-search-form" onsubmit="event.preventDefault(); return false;">
+            <div class="search-input-group">
+              <i class="bi bi-search search-icon" aria-hidden="true"></i>
+              <input type="text" id="blogSearchInput" class="blog-search-input" placeholder="Cari topik artikel (contoh: souvenir, pensiun, onboarding)..." aria-label="Cari judul artikel blog" autocomplete="off">
+              <button type="button" id="blogSearchClear" class="search-clear-btn" aria-label="Reset pencarian" style="display: none;">
+                <i class="bi bi-x-circle-fill" aria-hidden="true"></i>
+              </button>
+            </div>
+            <button type="submit" id="blogSearchBtn" class="blog-search-btn" aria-label="Tombol cari artikel">
+              <i class="bi bi-search" aria-hidden="true"></i>
+              <span>Cari Artikel</span>
+            </button>
+          </form>
+
+          <div id="blogSearchStatus" class="blog-search-status" style="display: none;" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Post List Section -->
+    <section id="post-list" class="post-list-dark">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <!-- No Results Fallback -->
+        <div id="blogNoResults" class="blog-no-results text-center" style="display: none;">
+          <div class="no-results-icon">
+            <i class="bi bi-search"></i>
+          </div>
+          <h3>Artikel Tidak Ditemukan</h3>
+          <p>Maaf, kami tidak menemukan artikel dengan kata kunci "<span id="noResultsQuery"></span>". Silakan coba kata kunci lain atau tampilkan seluruh artikel.</p>
+          <button type="button" class="btn-blog-read" onclick="clearBlogSearch()">Tampilkan Semua Artikel</button>
+        </div>
+
+        <div class="row gy-4">
+          <!-- Card: Paket Seminar Kit Custom: Panduan Pengadaan B2B -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/tas-seminar-kit-custom-kanvas-malang.webp" alt="Paket Seminar Kit Custom Panduan Pengadaan B2B untuk Perusahaan dan Instansi" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/paket-seminar-kit-custom-panduan-pengadaan-b2b">Paket Seminar Kit Custom: Panduan Pengadaan B2B untuk Perusahaan &amp; Instansi</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>18 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan komprehensif pengadaan paket seminar kit custom B2B: perumusan RAB, pemilihan kombinasi tas, notebook, tumbler, pulpen, standarisasi vendor PKP, e-Faktur PPN, dan SLA logistik Zero Defect.
+              </p>
+              <a href="/blog/paket-seminar-kit-custom-panduan-pengadaan-b2b" class="btn-blog-read">Baca Selengkapnya &rarr;</a>
+            </article>
+          </div>
+          <!-- Card: Hampers dan Gift Box Perusahaan Custom (Cluster 4 Pilar) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/hampers-perusahaan.webp" alt="Hampers dan Gift Box Perusahaan Custom untuk Karyawan, Klien, dan Mitra" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/hampers-gift-box-perusahaan">Hampers dan Gift Box Perusahaan Custom: Isi, Kemasan, Logo dan Harga</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#dina" class="author-gold-link" itemprop="author">Dina</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>17 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan komprehensif pengadaan hampers dan gift box perusahaan custom B2B untuk karyawan, klien, dan mitra bisnis. Pilihan isi kurasi, kemasan hard box, logo, kartu ucapan, dan kalkulasi budget.
+              </p>
+              <a href="/blog/hampers-gift-box-perusahaan" class="btn-blog-read">Baca Selengkapnya &rarr;</a>
+            </article>
+          </div>
+
+          <!-- Card: Rekomendasi Hampers Perusahaan untuk Karyawan dan Klien (Cluster 4 Pendukung 1) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/hampers-perusahaan.webp" alt="Rekomendasi Hampers Perusahaan untuk Karyawan dan Klien Custom" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/rekomendasi-hampers-perusahaan-untuk-karyawan-dan-klien">Rekomendasi Hampers Perusahaan untuk Karyawan dan Klien</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#dina" class="author-gold-link" itemprop="author">Dina</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>17 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan memilih hampers perusahaan untuk karyawan, klien, mitra, dan penerima VIP. Bandingkan isi paket, budget, kemasan, personalisasi, serta pertimbangan pengiriman.
+              </p>
+              <a href="/blog/rekomendasi-hampers-perusahaan-untuk-karyawan-dan-klien" class="btn-blog-read">Baca Selengkapnya &rarr;</a>
+            </article>
+          </div>
+
+          <!-- Card: Isi Hampers Perusahaan Akhir Tahun (Cluster 4 Pendukung 2) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/hampers-perusahaan.webp" alt="Isi Hampers Perusahaan Akhir Tahun untuk Karyawan dan Klien" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/isi-hampers-perusahaan-akhir-tahun">Isi Hampers Perusahaan Akhir Tahun: Ide Gift Box untuk Karyawan dan Klien</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#dina-rahmawati" class="author-gold-link" itemprop="author">Dina</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>17 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan memilih isi hampers perusahaan untuk akhir tahun. Susun gift box berdasarkan penerima, budget, kemasan, personalisasi, masa simpan produk, dan deadline pengiriman.
+              </p>
+              <a href="/blog/isi-hampers-perusahaan-akhir-tahun" class="btn-blog-read">Baca Selengkapnya &rarr;</a>
+            </article>
+          </div>
+
+          <!-- Card: Gift Box Perusahaan Custom Logo (Cluster 4 Pendukung 3) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/corporate-gift-set.webp" alt="Gift Box Perusahaan Custom Logo: Kemasan, Isi, dan Kartu Ucapan" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/gift-box-perusahaan-custom-logo">Gift Box Perusahaan Custom Logo: Kemasan, Isi dan Kartu Ucapan</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#dina-rahmawati" class="author-gold-link" itemprop="author">Dina</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>17 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Pesan gift box perusahaan custom dengan logo, kartu ucapan, tag nama, dan pilihan kemasan. Pelajari perbedaan rigid box, magnetic box, sleeve, paper bag, serta faktor biaya.
+              </p>
+              <a href="/blog/gift-box-perusahaan-custom-logo" class="btn-blog-read">Baca Selengkapnya &rarr;</a>
+            </article>
+          </div>
+
+          <!-- Card: Hampers Perusahaan Mewah Budget Terjangkau (Cluster 4 Pendukung 4) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/merchandise-corporate.webp" alt="Hampers Perusahaan Elegan dengan Budget Terjangkau" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/hampers-perusahaan-mewah-dengan-budget-terjangkau">Hampers Perusahaan Elegan dengan Budget Terjangkau: Cara Menyusun Gift Box</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#dina-rahmawati" class="author-gold-link" itemprop="author">Dina</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>17 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan menyusun hampers perusahaan yang tetap rapi dan berkesan sesuai budget. Pelajari prioritas isi, kemasan, branding, kartu ucapan, jumlah penerima, serta faktor biaya.
+              </p>
+              <a href="/blog/hampers-perusahaan-mewah-dengan-budget-terjangkau" class="btn-blog-read">Baca Selengkapnya &rarr;</a>
+            </article>
+          </div>
+
+          <!-- Card: Hampers Lebaran Perusahaan Custom (Cluster 4 Pendukung 5) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/hampers-lebaran.webp" alt="Hampers Lebaran Perusahaan Custom untuk Karyawan dan Klien" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/hampers-lebaran-perusahaan-custom">Hampers Lebaran Perusahaan Custom untuk Karyawan dan Klien</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#dina-rahmawati" class="author-gold-link" itemprop="author">Dina</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>17 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Pesan hampers Lebaran perusahaan custom untuk karyawan, klien, dan mitra. Pilih isi paket, gift box, kartu ucapan, logo, pengiriman, serta timeline pemesanan sebelum Idulfitri.
+              </p>
+              <a href="/blog/hampers-lebaran-perusahaan-custom" class="btn-blog-read">Baca Selengkapnya &rarr;</a>
+            </article>
+          </div>
+
+          <!-- Card: Hadiah Tahun Baru untuk Klien Perusahaan (Cluster 4 Pendukung 6) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/corporate-gifts.webp" alt="Hadiah Tahun Baru untuk Klien Perusahaan: Gift Box dan Hampers" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/hadiah-tahun-baru-untuk-klien-perusahaan">Hadiah Tahun Baru untuk Klien Perusahaan: Gift Box dan Hampers</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#dina-rahmawati" class="author-gold-link" itemprop="author">Dina</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>17 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan memilih hadiah Tahun Baru untuk klien perusahaan. Bandingkan gift box, hampers, corporate gift, kemasan, kartu ucapan, personalisasi, budget, dan pengiriman.
+              </p>
+              <a href="/blog/hadiah-tahun-baru-untuk-klien-perusahaan" class="btn-blog-read">Baca Selengkapnya &rarr;</a>
+            </article>
+          </div>
+
+          <!-- Card: Cara Memilih Kemasan Hampers Perusahaan (Cluster 4 Pendukung 7) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/corporate-gift-set.webp" alt="Cara Memilih Kemasan Hampers Perusahaan: Gift Box, Rigid Box dan Paper Bag" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/cara-memilih-kemasan-hampers-perusahaan">Cara Memilih Kemasan Hampers Perusahaan: Gift Box, Rigid Box dan Paper Bag</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#dina-rahmawati" class="author-gold-link" itemprop="author">Dina</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>17 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan memilih kemasan hampers perusahaan berdasarkan isi paket, budget, branding, jumlah pesanan, ketahanan pengiriman, serta pengalaman unboxing penerima.
+              </p>
+              <a href="/blog/cara-memilih-kemasan-hampers-perusahaan" class="btn-blog-read">Baca Selengkapnya &rarr;</a>
+            </article>
+          </div>
+
+                    <!-- Card: Merchandise Promosi untuk Brand Awareness (Cluster 3 Pendukung 1) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/merchandise-corporate.webp" alt="Merchandise Promosi untuk Brand Awareness: Cara Memilih Produk yang Tepat" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/merchandise-promosi-terlaris-untuk-brand-awareness">Merchandise Promosi untuk Brand Awareness: Cara Memilih Produk yang Tepat</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>16 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan memilih merchandise promosi untuk brand awareness berdasarkan target audiens, nilai pakai, desain logo proporsional, budget, dan aktivasi digital terukur.
+              </p>
+              <a href="/blog/merchandise-promosi-terlaris-untuk-brand-awareness" class="btn-blog-read" aria-label="Baca selengkapnya artikel Merchandise Promosi untuk Brand Awareness">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Merchandise untuk Pameran dan Expo Bisnis (Cluster 3 Pendukung 2) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/tas-seminar-kit-custom-logo.webp" alt="Merchandise untuk Pameran dan Expo Bisnis: Ide Giveaway dan Branding Booth" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/merchandise-untuk-pameran-dan-expo-bisnis">Merchandise untuk Pameran dan Expo Bisnis: Ide Giveaway dan Branding Booth</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>16 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Strategi memilih merchandise pameran dan expo bisnis: strategi dua tier giveaway vs VIP leads, integrasi QR code pelacak, manajemen kuantitas, dan checklist pra-event.
+              </p>
+              <a href="/blog/merchandise-untuk-pameran-dan-expo-bisnis" class="btn-blog-read" aria-label="Baca selengkapnya artikel Merchandise untuk Pameran dan Expo Bisnis">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Merchandise Custom Harga Grosir (Cluster 3 Pendukung 3) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/merchandise-perusahaan-lengkap.webp" alt="Merchandise Custom Harga Grosir: Faktor Harga, MOQ dan Cara Memesan" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/merchandise-custom-harga-grosir">Merchandise Custom Harga Grosir: Faktor Harga, MOQ dan Cara Memesan</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>16 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Pelajari 6 faktor penentu harga grosir merchandise custom B2B, perbedaan MOQ produk mentah vs MOQ mesin branding, checklist brief RFQ, dan tips efisiensi anggaran.
+              </p>
+              <a href="/blog/merchandise-custom-harga-grosir" class="btn-blog-read" aria-label="Baca selengkapnya artikel Merchandise Custom Harga Grosir">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+
+          <!-- Card: Cara Memilih Merchandise Perusahaan Sesuai Target Audiens (Cluster 3 Pendukung 4) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/merchandise-corporate.webp" alt="Cara Memilih Merchandise Perusahaan Sesuai Target Audiens" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/cara-memilih-merchandise-perusahaan-sesuai-target-audiens">Cara Memilih Merchandise Perusahaan Sesuai Target Audiens</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>16 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Pilih merchandise berdasarkan target audiens, tujuan kampanye, kebiasaan penerima, budget, dan nilai pakai. Panduan kurasi untuk expo, komunitas, pelanggan, dan karyawan.
+              </p>
+              <a href="/blog/cara-memilih-merchandise-perusahaan-sesuai-target-audiens" class="btn-blog-read" aria-label="Baca selengkapnya artikel Cara Memilih Merchandise Perusahaan Sesuai Target Audiens">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Merchandise Event yang Berguna dan Tidak Mudah Dibuang (Cluster 3 Pendukung 5) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/merchandise-perusahaan-lengkap.webp" alt="Merchandise Event yang Berguna dan Tidak Mudah Dibuang" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/merchandise-event-yang-berguna-dan-tidak-mudah-dibuang">Merchandise Event yang Berguna dan Tidak Mudah Dibuang</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>16 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan memilih suvenir event yang lebih berguna bagi penerima. Evaluasi nilai utilitas, daya tahan fisik, portabilitas venue, desain branding subtil, dan skenario pakai nyata.
+              </p>
+              <a href="/blog/merchandise-event-yang-berguna-dan-tidak-mudah-dibuang" class="btn-blog-read" aria-label="Baca selengkapnya artikel Merchandise Event yang Berguna dan Tidak Mudah Dibuang">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Teknik Cetak Logo Merchandise Perusahaan (Cluster 3 Pendukung 6) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/tumbler-stainless-sus304-custom-grafir.webp" alt="Teknik Cetak Logo Merchandise Perusahaan: Sablon, DTF, UV Print dan Laser" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/teknik-cetak-logo-merchandise-perusahaan">Teknik Cetak Logo Merchandise Perusahaan: Sablon, DTF, UV Print dan Laser</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>16 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Bandingkan 6 teknik branding logo merchandise: sablon manual, DTF, UV print flatbed, laser engraving, sublimasi, dan bordir. Pilih sesuai karakter bahan dan brand identity.
+              </p>
+              <a href="/blog/teknik-cetak-logo-merchandise-perusahaan" class="btn-blog-read" aria-label="Baca selengkapnya artikel Teknik Cetak Logo Merchandise Perusahaan">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Estimasi Anggaran Merchandise Promosi Perusahaan (Cluster 3 Pendukung 7) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/corporate-gift-set.webp" alt="Estimasi Anggaran Merchandise Promosi Perusahaan: Cara Menyusun Budget" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/estimasi-anggaran-merchandise-promosi-perusahaan">Estimasi Anggaran Merchandise Promosi Perusahaan: Cara Menyusun Budget</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>16 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan menyusun rencana anggaran biaya (RAB) merchandise promosi untuk expo, event, dan corporate gift. Hitung produk, branding, kemasan, logistik, buffer stock, dan aktivasi.
+              </p>
+              <a href="/blog/estimasi-anggaran-merchandise-promosi-perusahaan" class="btn-blog-read" aria-label="Baca selengkapnya artikel Estimasi Anggaran Merchandise Promosi Perusahaan">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Merchandise Perusahaan Custom (Cluster 3 Pillar) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/merchandise-perusahaan-lengkap.webp" alt="Merchandise Perusahaan Custom untuk Promosi, Event, dan Brand Awareness" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/merchandise-perusahaan-custom">Merchandise Perusahaan Custom untuk Promosi, Event, dan Brand Awareness</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>16 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan strategis pengadaan merchandise perusahaan custom B2B untuk brand awareness, expo pameran, product launch, dan promosi bisnis: komparasi teknik cetak logo, budget grosir, serta rekomendasi produk.
+              </p>
+              <a href="/blog/merchandise-perusahaan-custom" class="btn-blog-read" aria-label="Baca selengkapnya artikel Merchandise Perusahaan Custom untuk Promosi, Event, dan Brand Awareness">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Souvenir Kantor Custom (Pillar Page) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/souvenir-kantor-elegan.webp" alt="Souvenir Kantor Custom untuk Karyawan dan Acara Perusahaan" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/souvenir-kantor-custom">Souvenir Kantor Custom: Ide, Budget, dan Personalisasi Hadiah Karyawan</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>16 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan komprehensif pengadaan souvenir kantor custom B2B untuk perpisahan, pensiun, gathering, onboarding, dan hadiah karyawan: rekomendasi produk, alokasi budget, dan opsi personalisasi logo &amp; nama.
+              </p>
+              <a href="/blog/souvenir-kantor-custom" class="btn-blog-read" aria-label="Baca selengkapnya artikel Souvenir Kantor Custom untuk Karyawan dan Acara Perusahaan">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Souvenir Kantor di Bawah Rp50 Ribu (Pendukung 1) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/souvenir-kantor-mug-handuk.webp" alt="Souvenir Kantor di Bawah Rp50 Ribu: Ide Custom untuk Acara Perusahaan" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/souvenir-kantor-dibawah-50000">Souvenir Kantor di Bawah Rp50 Ribu: Pilihan Custom untuk Karyawan dan Acara Perusahaan</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>16 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan memilih souvenir kantor custom ekonomis di bawah Rp50.000: perbandingan produk fungsional, syarat MOQ, opsi cetak logo, dan cara menghindari biaya tambahan.
+              </p>
+              <a href="/blog/souvenir-kantor-dibawah-50000" class="btn-blog-read" aria-label="Baca selengkapnya artikel Souvenir Kantor di Bawah Rp50 Ribu: Pilihan Custom untuk Karyawan dan Acara Perusahaan">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Souvenir Perpisahan dan Pensiun Karyawan (Pendukung 2) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/souvenir-kantor-tumbler.webp" alt="Souvenir Perpisahan dan Pensiun Karyawan: Ide Hadiah Custom yang Berkesan" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/souvenir-perpisahan-dan-pensiun-karyawan">Souvenir Perpisahan dan Pensiun Karyawan: Pilihan Hadiah Custom yang Berkesan</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>16 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Rekomendasi souvenir perpisahan dan hadiah pensiun karyawan: panduan memilih plakat, tumbler engraving nama, agenda deboss, tips personalisasi masa kerja, dan timeline aman produksi.
+              </p>
+              <a href="/blog/souvenir-perpisahan-dan-pensiun-karyawan" class="btn-blog-read" aria-label="Baca selengkapnya artikel Souvenir Perpisahan dan Pensiun Karyawan">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+                    <!-- Card: Ide Souvenir Gathering dan Rapat Kantor (Pendukung 3) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/seminar-kit-payung-tumbler-tas.webp" alt="Ide Souvenir Gathering dan Rapat Kantor: Produk Custom untuk Peserta" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/ide-souvenir-gathering-dan-rapat-kantor">Ide Souvenir Gathering dan Rapat Kantor: Produk Custom untuk Peserta</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>16 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Cari souvenir untuk gathering, outing, rapat kerja, atau kick-off perusahaan? Bandingkan produk custom berdasarkan jumlah peserta, fungsi, branding logo, budget, dan kemudahan distribusi.
+              </p>
+              <a href="/blog/ide-souvenir-gathering-dan-rapat-kantor" class="btn-blog-read" aria-label="Baca selengkapnya artikel Ide Souvenir Gathering dan Rapat Kantor">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Souvenir Onboarding Karyawan Baru (Pendukung 4) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/seminar-kit-lanyar-notebook-pulpen.webp" alt="Souvenir Onboarding Karyawan Baru: Ide Welcome Kit Custom Perusahaan" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/souvenir-onboarding-karyawan-baru">Souvenir Onboarding Karyawan Baru: Ide Welcome Kit Custom Perusahaan</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>16 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan memilih souvenir onboarding dan welcome kit untuk karyawan baru. Pilih produk fungsional seperti notebook, tumbler, tote bag, lanyard, dan stationery dengan logo perusahaan.
+              </p>
+              <a href="/blog/souvenir-onboarding-karyawan-baru" class="btn-blog-read" aria-label="Baca selengkapnya artikel Souvenir Onboarding Karyawan Baru">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Souvenir Kantor Custom Logo Perusahaan (Pendukung 5) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/merchandise-kantor-custom.webp" alt="Souvenir Kantor Custom Logo Perusahaan: Teknik Cetak dan Pilihan Produk" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/souvenir-kantor-custom-logo-perusahaan">Souvenir Kantor Custom Logo Perusahaan: Teknik Cetak dan Pilihan Produk</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>16 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Pesan souvenir kantor dengan logo perusahaan. Bandingkan produk, metode cetak seperti sablon, UV print, laser engraving, sublimasi, dan bordir, serta siapkan file logo untuk mockup.
+              </p>
+              <a href="/blog/souvenir-kantor-custom-logo-perusahaan" class="btn-blog-read" aria-label="Baca selengkapnya artikel Souvenir Kantor Custom Logo Perusahaan">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Cara Memilih Souvenir Kantor Sesuai Budget (Pendukung 6) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/souvenir-kantor-mug-handuk.webp" alt="Cara Memilih Souvenir Kantor Sesuai Budget dan Jumlah Penerima" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/cara-memilih-souvenir-kantor-sesuai-budget">Cara Memilih Souvenir Kantor Sesuai Budget dan Jumlah Penerima</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>16 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan memilih souvenir kantor berdasarkan budget per penerima, jenis acara, jumlah karyawan, personalisasi, branding logo, kemasan, dan deadline produksi.
+              </p>
+              <a href="/blog/cara-memilih-souvenir-kantor-sesuai-budget" class="btn-blog-read" aria-label="Baca selengkapnya artikel Cara Memilih Souvenir Kantor Sesuai Budget">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Timeline Produksi Souvenir Kantor Custom (Pendukung 7) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/merchandise-perusahaan-lengkap.webp" alt="Berapa Lama Produksi Souvenir Kantor Custom? Timeline dan Deadline Acara" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/timeline-produksi-souvenir-kantor-custom">Berapa Lama Produksi Souvenir Kantor Custom? Timeline dan Deadline Acara</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>16 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Pelajari tahapan produksi souvenir kantor custom, dari brief, mockup, approval, personalisasi, quality check, hingga pengiriman. Rencanakan deadline gathering, perpisahan, dan onboarding.
+              </p>
+              <a href="/blog/timeline-produksi-souvenir-kantor-custom" class="btn-blog-read" aria-label="Baca selengkapnya artikel Berapa Lama Produksi Souvenir Kantor Custom">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Paket Seminar Kit Custom (Pillar Page) -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/illustration/ilustrasi-paket-seminar-kit-custom.webp" alt="Paket Seminar Kit Custom: Panduan Lengkap Pengadaan B2B" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/paket-seminar-kit-custom">Paket Seminar Kit Custom: Panduan Lengkap Pengadaan B2B</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>15 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan komprehensif pengadaan paket seminar kit custom untuk panitia, corporate, dan instansi B2B: matriks peruntukan, spesifikasi 5 item inti, 4 tier anggaran, MOQ, checklist evaluasi vendor, dan alur pemesanan.
+              </p>
+              <a href="/blog/paket-seminar-kit-custom" class="btn-blog-read" aria-label="Baca selengkapnya artikel Paket Seminar Kit Custom: Panduan Lengkap Pengadaan B2B">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Isi Paket Seminar Kit Profesional -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/paket-seminar-kit-maroon.webp" alt="Isi Paket Seminar Kit Profesional: Rekomendasi Produk untuk Peserta" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/isi-paket-seminar-kit-profesional">Isi Paket Seminar Kit Profesional: Rekomendasi Produk untuk Peserta</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>15 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan komprehensif 8 komponen fungsional seminar kit standar korporasi, matriks 4 tingkatan peserta, 4 tier budget pengadaan B2B, dan 5 jebakan fatal salah pilih item.
+              </p>
+              <a href="/blog/isi-paket-seminar-kit-profesional" class="btn-blog-read" aria-label="Baca selengkapnya artikel Isi Paket Seminar Kit Profesional: Rekomendasi Produk untuk Peserta">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Seminar Kit Custom Minimum Order Rendah -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/vendor-seminar-kit.webp" alt="Seminar Kit Custom MOQ Rendah: Solusi Praktis &amp; Cara Memilih Vendor" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/seminar-kit-custom-minimum-order-rendah">Seminar Kit Custom MOQ Rendah: Solusi Praktis &amp; Cara Memilih Vendor</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>15 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan pengadaan seminar kit batch kecil (MOQ 25-50 pcs) untuk workshop eksekutif &amp; VIP: struktur biaya per unit, opsi ready stock vs made-to-order, dan 8 poin checklist vendor.
+              </p>
+              <a href="/blog/seminar-kit-custom-minimum-order-rendah" class="btn-blog-read" aria-label="Baca selengkapnya artikel Seminar Kit Custom MOQ Rendah: Solusi Praktis &amp; Cara Memilih Vendor">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Harga Seminar Kit Custom -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/seminar-kit-perusahaan.webp" alt="Harga Seminar Kit Custom: Faktor Biaya dan Cara Menentukan Budget" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/harga-seminar-kit-custom">Harga Seminar Kit Custom: Faktor Biaya dan Cara Menentukan Budget</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>15 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan menghitung harga seminar kit custom B2B: komponen biaya produk, branding, packaging, simulasi anggaran 50-500 pax, dan tips efisiensi kas panitia.
+              </p>
+              <a href="/blog/harga-seminar-kit-custom" class="btn-blog-read" aria-label="Baca selengkapnya artikel Harga Seminar Kit Custom: Faktor Biaya dan Cara Menentukan Budget">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Contoh Seminar Kit untuk Event Kampus dan Perusahaan -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/merchandise-kampus.webp" alt="Contoh Seminar Kit untuk Kampus dan Perusahaan: Paket Sesuai Acara" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/contoh-seminar-kit-untuk-event-kampus-dan-perusahaan">Contoh Seminar Kit untuk Kampus dan Perusahaan: Paket Sesuai Acara</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>15 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Rekomendasi paket seminar kit berdasarkan use case: seminar mahasiswa, pelatihan internal karyawan, workshop teknis, konferensi nasional, dan cinderamata VIP.
+              </p>
+              <a href="/blog/contoh-seminar-kit-untuk-event-kampus-dan-perusahaan" class="btn-blog-read" aria-label="Baca selengkapnya artikel Contoh Seminar Kit untuk Kampus dan Perusahaan: Paket Sesuai Acara">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Cara Memilih Seminar Kit Sesuai Budget -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/seminarkit-tas-notebook.webp" alt="Cara Memilih Seminar Kit Sesuai Budget per Peserta" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/cara-memilih-seminar-kit-sesuai-budget">Cara Memilih Seminar Kit Sesuai Budget per Peserta</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>15 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Metode formulasi 1 hero item + 2 produk pelengkap, segmentasi budget peserta vs VIP, matriks harga Rp 20.000 - Rp 250.000+, dan 5 kiat mencegah over-budget.
+              </p>
+              <a href="/blog/cara-memilih-seminar-kit-sesuai-budget" class="btn-blog-read" aria-label="Baca selengkapnya artikel Cara Memilih Seminar Kit Sesuai Budget per Peserta">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Jenis Cetak Logo untuk Seminar Kit -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/tumbler-stainless-sus304-custom-grafir.webp" alt="Jenis Cetak Logo untuk Seminar Kit: Sablon, DTF, UV Print dan Laser" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/jenis-cetak-logo-untuk-seminar-kit">Jenis Cetak Logo untuk Seminar Kit: Sablon, DTF, UV Print dan Laser</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>15 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Komparasi 6 teknologi branding merchandise: sablon manual, digital transfer film (DTF), UV flatbed, laser engraving, sublimasi lanyard, dan bordir komputer.
+              </p>
+              <a href="/blog/jenis-cetak-logo-untuk-seminar-kit" class="btn-blog-read" aria-label="Baca selengkapnya artikel Jenis Cetak Logo untuk Seminar Kit: Sablon, DTF, UV Print dan Laser">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Timeline Produksi Seminar Kit Custom -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/vendor-seminar-kit.webp" alt="Berapa Lama Produksi Seminar Kit Custom? Timeline &amp; Lead Time" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/timeline-produksi-seminar-kit-custom">Berapa Lama Produksi Seminar Kit Custom? Timeline &amp; Lead Time</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>15 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan timeline pengerjaan seminar kit B2B: alur 8 tahap workshop, matriks waktu pengerjaan kilat 3-5 hari vs made-to-order, dan strategi mitigasi keterlambatan.
+              </p>
+              <a href="/blog/timeline-produksi-seminar-kit-custom" class="btn-blog-read" aria-label="Baca selengkapnya artikel Berapa Lama Produksi Seminar Kit Custom? Timeline &amp; Lead Time">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+
+          <!-- Card: 7 Tips Memilih Paket Seminar Kit yang Sesuai untuk Pengadaan Instansi -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/seminar-kit-diklat-bimtek.webp" alt="7 Tips Memilih Paket Seminar Kit yang Sesuai untuk Pengadaan Instansi" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/7-tips-memilih-paket-seminar-kit-yang-sesuai-untuk-pengadaan-instansi">7 Tips Memilih Paket Seminar Kit yang Sesuai untuk Pengadaan Instansi</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>15 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan komprehensif panitia &amp; Pejabat Pembuat Komitmen (PPK): spesifikasi tingkatan paket, estimasi biaya 50-200 pax, kepatuhan e-Faktur PPN 11%, SPK, dan 7 tips evaluasi vendor.
+              </p>
+              <a href="/blog/7-tips-memilih-paket-seminar-kit-yang-sesuai-untuk-pengadaan-instansi" class="btn-blog-read" aria-label="Baca selengkapnya artikel 7 Tips Memilih Paket Seminar Kit yang Sesuai untuk Pengadaan Instansi">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Minimum Order Seminar Kit -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/paket-seminar-kit-lengkap.webp" alt="Minimum Order Seminar Kit: MOQ, Jumlah Pesanan &amp; Perencanaan Event" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/minimum-order-seminar-kit">Minimum Order Seminar Kit: Cara Menentukan Jumlah Pesanan untuk Event</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>14 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Pelajari cara menentukan minimum order seminar kit, jumlah peserta, cadangan paket (buffer stock), serta faktor produksi yang memengaruhi MOQ. Ajukan quotation sesuai kebutuhan event Anda.
+              </p>
+              <a href="/blog/minimum-order-seminar-kit" class="btn-blog-read" aria-label="Baca selengkapnya artikel Minimum Order Seminar Kit: Cara Menentukan Jumlah Pesanan untuk Event">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Waktu Produksi Seminar Kit -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/seminar-kits-vendor.webp" alt="Waktu Produksi Seminar Kit: Lead Time, Approval &amp; Pengiriman Event" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/waktu-produksi-seminar-kit">Waktu Produksi Seminar Kit: Cara Merencanakan Pesanan Sebelum Hari Acara</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>14 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Ketahui faktor yang memengaruhi waktu produksi seminar kit, dari konsultasi, approval desain, produksi, quality control, hingga pengiriman. Rencanakan order event dengan lebih aman.
+              </p>
+              <a href="/blog/waktu-produksi-seminar-kit" class="btn-blog-read" aria-label="Baca selengkapnya artikel Waktu Produksi Seminar Kit: Cara Merencanakan Pesanan Sebelum Hari Acara">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Cara Memilih Vendor Seminar Kit -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/vendor-seminar-kit.webp" alt="Cara Memilih Vendor Seminar Kit: Checklist Kualitas, Custom &amp; Pengiriman" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/cara-memilih-vendor-seminar-kit">Cara Memilih Vendor Seminar Kit yang Tepat untuk Event Anda</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>14 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Gunakan checklist memilih vendor seminar kit: cek spesifikasi, portofolio, sample, custom logo, MOQ, lead time, quality control, pengiriman, dan proses quotation sebelum memesan.
+              </p>
+              <a href="/blog/cara-memilih-vendor-seminar-kit" class="btn-blog-read" aria-label="Baca selengkapnya artikel Cara Memilih Vendor Seminar Kit yang Tepat untuk Event Anda">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: Quality Control Seminar Kit -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/seminar-kit-custom.webp" alt="Quality Control Seminar Kit: Checklist Sebelum Pengiriman &amp; Event" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/quality-control-seminar-kit">Quality Control Seminar Kit: Checklist untuk Memastikan Paket Event Siap Digunakan</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>14 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Pelajari checklist quality control seminar kit sebelum pengiriman atau distribusi event: cek isi paket, jumlah, kualitas item, logo, packaging, dan kondisi barang.
+              </p>
+              <a href="/blog/quality-control-seminar-kit" class="btn-blog-read" aria-label="Baca selengkapnya artikel Quality Control Seminar Kit: Checklist untuk Memastikan Paket Event Siap Digunakan">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+
+          <!-- Card: 2026-09-13 - Rekomendasi Seminar Kit Berdasarkan Budget, Peserta, dan Jenis Acara -> Natasya ZW -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/Seminar-Kits-Lengkap.webp" alt="Rekomendasi Seminar Kit Berdasarkan Budget Acara &amp; Jumlah Peserta" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/seminar-kit-berdasarkan-budget">Rekomendasi Seminar Kit Berdasarkan Budget, Peserta, dan Jenis Acara</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>13 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Rencanakan seminar kit sesuai budget acara. Pelajari cara menentukan prioritas item, memilih paket hemat hingga premium, menyesuaikan jumlah peserta, dan meminta quotation yang tepat.
+              </p>
+              <a href="/blog/seminar-kit-berdasarkan-budget" class="btn-blog-read" aria-label="Baca selengkapnya artikel Rekomendasi Seminar Kit Berdasarkan Budget, Peserta, dan Jenis Acara">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-13 - Seminar Kit Standar vs Premium: Mana yang Cocok untuk Event Anda? -> Natasya ZW -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/paket-seminar-kit-maroon.webp" alt="Seminar Kit Standar vs Premium: Perbandingan Isi, Material &amp; Budget" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/seminar-kit-standar-vs-premium">Seminar Kit Standar vs Premium: Mana yang Cocok untuk Event Anda?</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>13 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Bandingkan seminar kit standar dan premium berdasarkan isi paket, material, custom logo, packaging, target peserta, dan pertimbangan budget untuk event Anda.
+              </p>
+              <a href="/blog/seminar-kit-standar-vs-premium" class="btn-blog-read" aria-label="Baca selengkapnya artikel Seminar Kit Standar vs Premium: Mana yang Cocok untuk Event Anda?">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-13 - Seminar Kit vs Souvenir: Perbedaan, Fungsi, dan Cara Memilih untuk Event -> Natasya ZW -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/merchandise-souvenir.webp" alt="Seminar Kit vs Souvenir: Perbedaan dan Pilihan untuk Peserta Event" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/seminar-kit-vs-souvenir">Seminar Kit vs Souvenir: Perbedaan, Fungsi, dan Cara Memilih untuk Event</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>13 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Ketahui perbedaan seminar kit dan souvenir untuk event. Bandingkan tujuan, isi, manfaat bagi peserta, peran branding, serta cara menggabungkannya dalam paket acara.
+              </p>
+              <a href="/blog/seminar-kit-vs-souvenir" class="btn-blog-read" aria-label="Baca selengkapnya artikel Seminar Kit vs Souvenir: Perbedaan, Fungsi, dan Cara Memilih untuk Event">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-13 - Seminar Kit vs Goodie Bag: Apa Bedanya dan Mana yang Cocok untuk Event? -> Natasya ZW -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/seminarkit-tas-notebook.webp" alt="Seminar Kit vs Goodie Bag: Perbedaan, Isi &amp; Pilihan untuk Event" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/seminar-kit-vs-goodie-bag">Seminar Kit vs Goodie Bag: Apa Bedanya dan Mana yang Cocok untuk Event?</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>13 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Pahami perbedaan seminar kit dan goodie bag untuk event. Bandingkan fungsi, isi, tujuan branding, dan cara memilih sesuai kebutuhan peserta serta budget acara.
+              </p>
+              <a href="/blog/seminar-kit-vs-goodie-bag" class="btn-blog-read" aria-label="Baca selengkapnya artikel Seminar Kit vs Goodie Bag: Apa Bedanya dan Mana yang Cocok untuk Event?">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-13 - Jenis Seminar Kit: Hemat, Standar, Premium, Custom & Eco-Friendly -> Natasya ZW -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/merchandise-seminar-kit-custom-lengkap.webp" alt="Jenis Seminar Kit: Hemat, Standar, Premium, Custom & Eco-Friendly" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/jenis-seminar-kit">Jenis Seminar Kit: Hemat, Standar, Premium, Custom & Eco-Friendly</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>13 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Kenali jenis seminar kit hemat, standar, premium, custom, dan eco-friendly. Pelajari perbedaan isi, kegunaan, serta cara memilih paket untuk seminar, workshop, atau event perusahaan.
+              </p>
+              <a href="/blog/jenis-seminar-kit" class="btn-blog-read" aria-label="Baca selengkapnya artikel Jenis Seminar Kit: Hemat, Standar, Premium, Custom & Eco-Friendly">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-13 - Isi Seminar Kit: Rekomendasi Barang untuk Event, Workshop & Training -> Natasya ZW -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/paket-seminar-kit-lengkap.webp" alt="Isi Seminar Kit: Rekomendasi Barang untuk Event, Workshop & Training" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/isi-seminar-kit">Isi Seminar Kit: Rekomendasi Barang untuk Event, Workshop & Training</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>13 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Bingung menentukan isi seminar kit? Lihat rekomendasi tas, notebook, pulpen, lanyard, tumbler, dan merchandise lain berdasarkan kebutuhan acara, peserta, dan budget.
+              </p>
+              <a href="/blog/isi-seminar-kit" class="btn-blog-read" aria-label="Baca selengkapnya artikel Isi Seminar Kit: Rekomendasi Barang untuk Event, Workshop & Training">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-13 - Apa Itu Seminar Kit? Pengertian, Isi, dan Fungsinya untuk Event -> Natasya ZW -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/blog/seminar-kit-custom.webp" alt="Apa Itu Seminar Kit? Pengertian, Isi, dan Fungsinya untuk Event" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/apa-itu-seminar-kit">Apa Itu Seminar Kit? Pengertian, Isi, dan Fungsinya untuk Event</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>13 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Seminar kit adalah paket perlengkapan peserta untuk seminar, workshop, training, dan event. Pelajari pengertian, isi umum, fungsi, jenis, serta cara memilihnya.
+              </p>
+              <a href="/blog/apa-itu-seminar-kit" class="btn-blog-read" aria-label="Baca selengkapnya artikel Apa Itu Seminar Kit? Pengertian, Isi, dan Fungsinya untuk Event">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-09 - Hard Cover Artinya Apa? Penjelasan Lengkap untuk Pemula di Dunia Cetak -> Dina Rahmawati -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/agenda-seminar.webp" alt="Hard Cover Artinya Apa? Penjelasan Lengkap untuk Pemula di Dunia Cetak" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/hard-cover-artinya-apa-penjelasan-lengkap-untuk-pemula-di-dunia-cetak">Hard Cover Artinya Apa? Penjelasan Lengkap untuk Pemula di Dunia Cetak</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#dina-rahmawati" class="author-gold-link" itemprop="author">Dina Rahmawati</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>09 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Hard Cover Artinya Apa? Penjelasan Lengkap untuk Pemula di Dunia Cetak. Pahami struktur karton board, kelebihan, komparasi vs soft cover, dan aplikasi buku agenda kantor.
+              </p>
+              <a href="/blog/hard-cover-artinya-apa-penjelasan-lengkap-untuk-pemula-di-dunia-cetak" class="btn-blog-read" aria-label="Baca selengkapnya artikel Hard Cover Artinya Apa? Penjelasan Lengkap untuk Pemula di Dunia Cetak">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-09 - Kalender Gantung Custom: Ide Desain dan Ukuran Ideal untuk Ruang Kerja -> Herman Sulis -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/merchandise-corporate.webp" alt="Kalender Gantung Custom: Ide Desain dan Ukuran Ideal untuk Ruang Kerja" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/kalender-gantung-custom-ide-desain-dan-ukuran-ideal-untuk-ruang-kerja">Kalender Gantung Custom: Ide Desain dan Ukuran Ideal untuk Ruang Kerja</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>09 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Kalender Gantung Custom: Ide Desain dan Ukuran Ideal untuk Ruang Kerja. Panduan ukuran 32x48 cm, 38x53 cm, bahan kertas, dan finishing klem seng vs spiral hanger.
+              </p>
+              <a href="/blog/kalender-gantung-custom-ide-desain-dan-ukuran-ideal-untuk-ruang-kerja" class="btn-blog-read" aria-label="Baca selengkapnya artikel Kalender Gantung Custom: Ide Desain dan Ukuran Ideal untuk Ruang Kerja">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-09 - Studi Kasus: Pengadaan Seminar Kit untuk Kampus Negeri di Malang -> Natasya ZW -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/merchandise-kampus.webp" alt="Studi Kasus: Pengadaan Seminar Kit untuk Kampus Negeri di Malang" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/studi-kasus-pengadaan-seminar-kit-untuk-kampus-negeri-di-malang">Studi Kasus: Pengadaan Seminar Kit untuk Kampus Negeri di Malang</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>09 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Studi Kasus: Pengadaan Seminar Kit untuk Kampus Negeri di Malang. Kisah sukses produksi 1.200 paket seminar kit konferensi internasional bergaransi tepat waktu & e-Faktur PPN.
+              </p>
+              <a href="/blog/studi-kasus-pengadaan-seminar-kit-untuk-kampus-negeri-di-malang" class="btn-blog-read" aria-label="Baca selengkapnya artikel Studi Kasus: Pengadaan Seminar Kit untuk Kampus Negeri di Malang">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-08 - Buku Sampul Custom: Cara Memilih Bahan Sampul yang Tepat untuk Agenda -> Dina Rahmawati -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/agenda-seminar.webp" alt="Buku Sampul Custom: Cara Memilih Bahan Sampul yang Tepat untuk Agenda" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/buku-sampul-custom-cara-memilih-bahan-sampul-yang-tepat-untuk-agenda">Buku Sampul Custom: Cara Memilih Bahan Sampul yang Tepat untuk Agenda</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#dina-rahmawati" class="author-gold-link" itemprop="author">Dina Rahmawati</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>08 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Buku Sampul Custom: Cara Memilih Bahan Sampul yang Tepat untuk Agenda. Ulasan bahan kulit PU, hardcover board, kraft eco, dan teknik finishing logo.
+              </p>
+              <a href="/blog/buku-sampul-custom-cara-memilih-bahan-sampul-yang-tepat-untuk-agenda" class="btn-blog-read" aria-label="Baca selengkapnya artikel Buku Sampul Custom: Cara Memilih Bahan Sampul yang Tepat untuk Agenda">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-08 - Daftar Harga Souvenir Kantor Terbaru: Panduan Anggaran untuk Procurement -> Natasya ZW -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/corporate-gift-custom.webp" alt="Daftar Harga Souvenir Kantor Terbaru: Panduan Anggaran untuk Procurement" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/daftar-harga-souvenir-kantor-terbaru-panduan-anggaran-untuk-procurement">Daftar Harga Souvenir Kantor Terbaru: Panduan Anggaran untuk Procurement</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>08 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Daftar Harga Souvenir Kantor Terbaru: Panduan Anggaran untuk Procurement. Rincian harga tumbler SUS304, agenda kulit, pulpen metal, dan gift set resmi PKP.
+              </p>
+              <a href="/blog/daftar-harga-souvenir-kantor-terbaru-panduan-anggaran-untuk-procurement" class="btn-blog-read" aria-label="Baca selengkapnya artikel Daftar Harga Souvenir Kantor Terbaru: Panduan Anggaran untuk Procurement">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-08 - Kalender Spiral: Kelebihan Binding Spiral untuk Kalender Meja dan Dinding -> Herman Sulis -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/merchandise-corporate.webp" alt="Kalender Spiral: Kelebihan Binding Spiral untuk Kalender Meja dan Dinding" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/kalender-spiral-kelebihan-binding-spiral-untuk-kalender-meja-dan-dinding">Kalender Spiral: Kelebihan Binding Spiral untuk Kalender Meja dan Dinding</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>08 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Kalender Spiral: Kelebihan Binding Spiral untuk Kalender Meja dan Dinding. Ulasan lengkap keunggulan kawat wire-o, jenis kertas, dan tips desain kalender promosi kantor.
+              </p>
+              <a href="/blog/kalender-spiral-kelebihan-binding-spiral-untuk-kalender-meja-dan-dinding" class="btn-blog-read" aria-label="Baca selengkapnya artikel Kalender Spiral: Kelebihan Binding Spiral untuk Kalender Meja dan Dinding">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-07 - Buku Jilid: Jenis-Jenis Metode Jilid dan Kegunaannya untuk Dokumen Kantor -> Dina Rahmawati -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/agenda-seminar.webp" alt="Buku Jilid: Jenis-Jenis Metode Jilid dan Kegunaannya untuk Dokumen Kantor" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/buku-jilid-jenis-jenis-metode-jilid-dan-kegunaannya-untuk-dokumen-kantor">Buku Jilid: Jenis-Jenis Metode Jilid dan Kegunaannya untuk Dokumen Kantor</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#dina-rahmawati" class="author-gold-link" itemprop="author">Dina Rahmawati</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>07 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Buku Jilid: Jenis-Jenis Metode Jilid dan Kegunaannya untuk Dokumen Kantor. Panduan lengkap jilid spiral kawat, perfect binding lem panas, jilid baut, dan hardcover jahit benang.
+              </p>
+              <a href="/blog/buku-jilid-jenis-jenis-metode-jilid-dan-kegunaannya-untuk-dokumen-kantor" class="btn-blog-read" aria-label="Baca selengkapnya artikel Buku Jilid: Jenis-Jenis Metode Jilid dan Kegunaannya untuk Dokumen Kantor">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-07 - Desain Kalender Meja Custom: Inspirasi Layout & Branding Perusahaan -> Herman Sulis -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/merchandise-corporate.webp" alt="Desain Kalender Meja Custom: Inspirasi Layout & Branding Perusahaan" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/desain-kalender-meja-custom-inspirasi-layout-untuk-branding-perusahaan">Desain Kalender Meja Custom: Inspirasi Layout & Branding Perusahaan</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>07 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Desain Kalender Meja Custom: Inspirasi Layout untuk Branding Perusahaan. Panduan lengkap desain kalender meja kantor, material dudukan, ukuran, dan tips layout profesional.
+              </p>
+              <a href="/blog/desain-kalender-meja-custom-inspirasi-layout-untuk-branding-perusahaan" class="btn-blog-read" aria-label="Baca selengkapnya artikel Desain Kalender Meja Custom: Inspirasi Layout & Branding Perusahaan">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-07 - Seminar Kit Surabaya Custom: Paket Lengkap untuk Seminar, Workshop, dan Event Kampus -> Natasya ZW -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/seminar-kit-custom.webp" alt="Seminar Kit Surabaya Custom: Paket Lengkap untuk Seminar, Workshop, dan Event Kampus" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/seminar-kit-surabaya-custom-untuk-seminar-workshop-dan-event-kampus">Seminar Kit Surabaya Custom: Paket Lengkap untuk Seminar, Workshop, dan Event Kampus</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>07 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Seminar Kit Surabaya Custom: Paket Lengkap untuk Seminar, Workshop, dan Event Kampus. Panduan pengadaan paket seminar kit di Surabaya dengan legalitas PKP & Faktur PPN 11%.
+              </p>
+              <a href="/blog/seminar-kit-surabaya-custom-untuk-seminar-workshop-dan-event-kampus" class="btn-blog-read" aria-label="Baca selengkapnya artikel Seminar Kit Surabaya Custom: Paket Lengkap untuk Seminar, Workshop, dan Event Kampus">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-06 - Buku Hardcover Custom: Material dan Proses Produksi yang Perlu Diketahui -> Dina Rahmawati -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/agenda-seminar.webp" alt="Buku Hardcover Custom: Material dan Proses Produksi yang Perlu Diketahui" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/buku-hardcover-custom-material-dan-proses-produksi">Buku Hardcover Custom: Material dan Proses Produksi yang Perlu Diketahui</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#dina-rahmawati" class="author-gold-link" itemprop="author">Dina Rahmawati</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>06 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan teknis pembuatan buku hardcover custom: pemilihan material karton board, jenis kertas isi Bookpaper vs HVS, proses penjilidan jahit benang, dan opsi branding deboss emas.
+              </p>
+              <a href="/blog/buku-hardcover-custom-material-dan-proses-produksi" class="btn-blog-read" aria-label="Baca selengkapnya artikel Buku Hardcover Custom: Material dan Proses Produksi yang Perlu Diketahui">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-06 - Desain Kalender Dinding yang Menarik: Tips Layout dan Pemilihan Warna Brand -> Herman Sulis -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/merchandise-corporate.webp" alt="Desain Kalender Dinding yang Menarik: Tips Layout dan Pemilihan Warna Brand" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/desain-kalender-dinding-menarik-layout-warna-brand">Desain Kalender Dinding yang Menarik: Tips Layout dan Pemilihan Warna Brand</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>06 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Tips merancang desain kalender dinding promosi kantor yang menarik: proporsi grid penanggalan, hierarki tipografi, harmonisasi warna brand corporate, dan spesifikasi cetak offset bergaransi.
+              </p>
+              <a href="/blog/desain-kalender-dinding-menarik-layout-warna-brand" class="btn-blog-read" aria-label="Baca selengkapnya artikel Desain Kalender Dinding yang Menarik: Tips Layout dan Pemilihan Warna Brand">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-06 - Souvenir Kantor untuk Karyawan dan Klien: Ide Terlengkap Berdasarkan Budget -> Natasya ZW -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/corporate-gift-set.webp" alt="Souvenir Kantor untuk Karyawan dan Klien: Ide Terlengkap Berdasarkan Budget" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/souvenir-kantor-karyawan-dan-klien-berdasarkan-budget">Souvenir Kantor untuk Karyawan dan Klien: Ide Terlengkap Berdasarkan Budget</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>06 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Ide souvenir kantor terlengkap untuk karyawan dan klien B2B berdasarkan tingkatan budget (Ekonomis Rp 25rb, Menengah Rp 65rb, Premium Rp 150rb+) dengan legalitas faktur PPN resmi.
+              </p>
+              <a href="/blog/souvenir-kantor-karyawan-dan-klien-berdasarkan-budget" class="btn-blog-read" aria-label="Baca selengkapnya artikel Souvenir Kantor untuk Karyawan dan Klien: Ide Terlengkap Berdasarkan Budget">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-05 - Hard Cover Buku: Pengertian, Bahan, dan Kelebihan Dibanding Soft Cover -> Dina Rahmawati -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/agenda-seminar.webp" alt="Hard Cover Buku: Pengertian, Bahan, dan Kelebihan Dibanding Soft Cover" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/hard-cover-buku-pengertian-bahan-kelebihan">Hard Cover Buku: Pengertian, Bahan, dan Kelebihan Dibanding Soft Cover</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#dina-rahmawati" class="author-gold-link" itemprop="author">Dina Rahmawati</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>05 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan lengkap hard cover buku: pengertian, susunan bahan karton board (Greyboard/Yellowboard), perbandingan daya tahan vs soft cover, dan aplikasi pada agenda souvenir kantor.
+              </p>
+              <a href="/blog/hard-cover-buku-pengertian-bahan-kelebihan" class="btn-blog-read" aria-label="Baca selengkapnya artikel Hard Cover Buku: Pengertian, Bahan, dan Kelebihan Dibanding Soft Cover">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-05 - Kalender Libur Nasional 2027: Referensi untuk Desain Kalender Kantor -> Herman Sulis -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/merchandise-corporate.webp" alt="Kalender Libur Nasional 2027: Referensi untuk Desain Kalender Kantor" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/kalender-libur-nasional-2027-desain-kalender-kantor">Kalender Libur Nasional 2027: Referensi untuk Desain Kalender Kantor</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>05 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Referensi daftar hari libur nasional dan cuti bersama 2027 resmi SKB 3 Menteri untuk desain kalender dinding dan meja kantor: timeline cetak, tips layout penanggalan, dan estimasi biaya pabrik.
+              </p>
+              <a href="/blog/kalender-libur-nasional-2027-desain-kalender-kantor" class="btn-blog-read" aria-label="Baca selengkapnya artikel Kalender Libur Nasional 2027: Referensi untuk Desain Kalender Kantor">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-05 - Supplier Souvenir Perusahaan: Cara Kerja Sama Rutin dan Sistem Kontrak -> Natasya ZW -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/corporate-gift-set.webp" alt="Supplier Souvenir Perusahaan: Cara Kerja Sama Rutin dan Sistem Kontrak" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/supplier-souvenir-perusahaan-kerja-sama-dan-kontrak">Supplier Souvenir Perusahaan: Cara Kerja Sama Rutin dan Sistem Kontrak</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>05 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan lengkap memilih supplier souvenir perusahaan untuk pengadaan rutin: sistem kontrak tahunan (PKS), SLA deadline terjamin, legalitas faktur PPN, dan efisiensi anggaran B2B.
+              </p>
+              <a href="/blog/supplier-souvenir-perusahaan-kerja-sama-dan-kontrak" class="btn-blog-read" aria-label="Baca selengkapnya artikel Supplier Souvenir Perusahaan: Cara Kerja Sama Rutin dan Sistem Kontrak">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-04 - Cara Memesan Seminar Kit untuk Instansi & Kampus: Alur Kerja Sama Lengkap -> Natasya ZW -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/seminar-kit-custom.webp" alt="Cara Memesan Seminar Kit untuk Instansi & Kampus: Alur Kerja Sama Lengkap" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/cara-memesan-seminar-kit-instansi-kampus">Cara Memesan Seminar Kit untuk Instansi & Kampus: Alur Kerja Sama Lengkap</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>04 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan lengkap cara memesan paket seminar kit untuk instansi pemerintah, BUMN, dan kampus: alur konsultasi, desain mockup 3D, legalitas faktur pajak PPN, dan jaminan SLA tiba H-3.
+              </p>
+              <a href="/blog/cara-memesan-seminar-kit-instansi-kampus" class="btn-blog-read" aria-label="Baca selengkapnya artikel Cara Memesan Seminar Kit untuk Instansi & Kampus: Alur Kerja Sama Lengkap">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-04 - Laminasi Glossy: Kelebihan, Kekurangan, dan Aplikasi pada Produk Cetak -> Herman Sulis -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/merchandise-corporate.webp" alt="Laminasi Glossy: Kelebihan, Kekurangan, dan Aplikasi pada Produk Cetak" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/laminasi-glossy-kelebihan-kekurangan-aplikasi">Laminasi Glossy: Kelebihan, Kekurangan, dan Aplikasi pada Produk Cetak</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>04 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan lengkap laminasi glossy: kelebihan kilap visual, proteksi air & debu, kekurangan, serta aplikasi terbaik pada brosur, kalender, poster, dan packaging souvenir.
+              </p>
+              <a href="/blog/laminasi-glossy-kelebihan-kekurangan-aplikasi" class="btn-blog-read" aria-label="Baca selengkapnya artikel Laminasi Glossy: Kelebihan, Kekurangan, dan Aplikasi pada Produk Cetak">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-04 - Ukuran Kalender Standar: Perbandingan Kalender Dinding, Meja, dan Duduk -> Herman Sulis -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/merchandise-corporate.webp" alt="Ukuran Kalender Standar: Perbandingan Kalender Dinding, Meja, dan Duduk" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/ukuran-kalender-standar-dinding-meja-duduk">Ukuran Kalender Standar: Perbandingan Kalender Dinding, Meja, dan Duduk</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>04 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan perbandingan ukuran kalender standar: kalender dinding (38x53 cm, A3, A2), kalender meja & duduk (21x15 cm), jenis bahan kertas Art Carton, dan estimasi biaya cetak.
+              </p>
+              <a href="/blog/ukuran-kalender-standar-dinding-meja-duduk" class="btn-blog-read" aria-label="Baca selengkapnya artikel Ukuran Kalender Standar: Perbandingan Kalender Dinding, Meja, dan Duduk">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-03 - Corporate Gift: Pengertian, Manfaat, dan Cara Memilih untuk Klien & Karyawan -> Natasya ZW -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/corporate-gift-set.webp" alt="Corporate Gift: Pengertian, Manfaat, dan Cara Memilih untuk Klien & Karyawan" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/corporate-gift-klien-dan-karyawan">Corporate Gift: Pengertian, Manfaat, dan Cara Memilih untuk Klien & Karyawan</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>03 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan lengkap corporate gift untuk perusahaan: pengertian, manfaat retensi klien B2B & loyalitas karyawan, estimasi RAB harga paket, dan kriteria memilih vendor resmi.
+              </p>
+              <a href="/blog/corporate-gift-klien-dan-karyawan" class="btn-blog-read" aria-label="Baca selengkapnya artikel Corporate Gift: Pengertian, Manfaat, dan Cara Memilih untuk Klien & Karyawan">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-03 - Kalender Duduk Custom untuk Meja Kerja: Ukuran, Bahan, dan Contoh Desain -> Herman Sulis -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/merchandise-corporate.webp" alt="Kalender Duduk Custom untuk Meja Kerja: Ukuran, Bahan, dan Contoh Desain" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/kalender-duduk-custom-meja-kerja">Kalender Duduk Custom untuk Meja Kerja: Ukuran, Bahan, dan Contoh Desain</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>03 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Panduan lengkap kalender duduk custom untuk meja kerja kantor: standar ukuran lanskap/potret, bahan Art Carton 260 gsm, tatakan linen board, dan estimasi harga cetak offset.
+              </p>
+              <a href="/blog/kalender-duduk-custom-meja-kerja" class="btn-blog-read" aria-label="Baca selengkapnya artikel Kalender Duduk Custom untuk Meja Kerja: Ukuran, Bahan, dan Contoh Desain">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-03 - Laminasi Doff vs Glossy: Mana yang Lebih Baik untuk Souvenir dan Packaging? -> Herman Sulis -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/merchandise-corporate.webp" alt="Laminasi Doff vs Glossy: Mana yang Lebih Baik untuk Souvenir dan Packaging?" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/laminasi-doff-vs-glossy-souvenir-packaging">Laminasi Doff vs Glossy: Mana yang Lebih Baik untuk Souvenir dan Packaging?</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>03 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Ulasan komparasi lengkap laminasi doff vs glossy untuk souvenir kantor, cover buku agenda, kalender, dan packaging hardbox: kelebihan, kekurangan, dan tips memilih sesuai branding.
+              </p>
+              <a href="/blog/laminasi-doff-vs-glossy-souvenir-packaging" class="btn-blog-read" aria-label="Baca selengkapnya artikel Laminasi Doff vs Glossy: Mana yang Lebih Baik untuk Souvenir dan Packaging?">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-02 - Binder Ukuran B5: Kapan Sebaiknya Dipakai untuk Dokumen Kantor? -> Dina Rahmawati -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/seminar-kit-lanyar-notebook-pulpen.webp" alt="Binder Ukuran B5: Kapan Sebaiknya Dipakai untuk Dokumen Kantor?" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/binder-ukuran-b5-untuk-dokumen-kantor">Binder Ukuran B5: Kapan Sebaiknya Dipakai untuk Dokumen Kantor?</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#dina-rahmawati" class="author-gold-link" itemprop="author">Dina Rahmawati</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>02 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Binder Ukuran B5: Kapan Sebaiknya Dipakai untuk Dokumen Kantor?. Panduan lengkap binder ukuran b5 untuk kebutuhan souvenir & corporate gift perusahaan.
+              </p>
+              <a href="/blog/binder-ukuran-b5-untuk-dokumen-kantor" class="btn-blog-read" aria-label="Baca selengkapnya artikel Binder Ukuran B5: Kapan Sebaiknya Dipakai untuk Dokumen Kantor?">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-02 - Kalender Dinding Custom Logo: Ide Desain dan Estimasi Harga per Unit -> Herman Sulis -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/merchandise-corporate.webp" alt="Kalender Dinding Custom Logo: Ide Desain dan Estimasi Harga per Unit" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/kalender-dinding-custom-logo">Kalender Dinding Custom Logo: Ide Desain dan Estimasi Harga per Unit</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>02 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Kalender Dinding Custom Logo: Ide Desain dan Estimasi Harga per Unit. Panduan lengkap kalender dinding untuk kebutuhan souvenir & corporate gift perusahaan.
+              </p>
+              <a href="/blog/kalender-dinding-custom-logo" class="btn-blog-read" aria-label="Baca selengkapnya artikel Kalender Dinding Custom Logo: Ide Desain dan Estimasi Harga per Unit">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-02 - Vendor Souvenir Kantor Terpercaya: 7 Pertanyaan Wajib Sebelum Memesan -> Natasya ZW -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/merchandise-corporate.webp" alt="Vendor Souvenir Kantor Terpercaya: 7 Pertanyaan Wajib Sebelum Memesan" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/vendor-souvenir-kantor-terpercaya">Vendor Souvenir Kantor Terpercaya: 7 Pertanyaan Wajib Sebelum Memesan</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>02 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Vendor Souvenir Kantor Terpercaya: 7 Pertanyaan Wajib Sebelum Memesan. Panduan lengkap vendor souvenir kantor untuk kebutuhan souvenir & corporate gift bergaransi resmi.
+              </p>
+              <a href="/blog/vendor-souvenir-kantor-terpercaya" class="btn-blog-read" aria-label="Baca selengkapnya artikel Vendor Souvenir Kantor Terpercaya: 7 Pertanyaan Wajib Sebelum Memesan">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-01 - Cetak Kalender Custom: Panduan Pesan dari Desain sampai Cetak Massal -> Herman Sulis -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/merchandise-corporate.webp" alt="Cetak Kalender Custom: Panduan Pesan dari Desain sampai Cetak Massal" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/cetak-kalender-custom">Cetak Kalender Custom: Panduan Pesan dari Desain sampai Cetak Massal</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>01 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Cetak Kalender Custom: Panduan Pesan dari Desain sampai Cetak Massal. Panduan lengkap cetak kalender untuk kebutuhan souvenir & corporate gift perusahaan bergaransi resmi.
+              </p>
+              <a href="/blog/cetak-kalender-custom" class="btn-blog-read" aria-label="Baca selengkapnya artikel Cetak Kalender Custom: Panduan Pesan dari Desain sampai Cetak Massal">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-01 - Apa Saja Isi Seminar Kit yang Ideal untuk Perusahaan? (Checklist Lengkap) -> Natasya ZW -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/seminar-kit-custom.webp" alt="Apa Saja Isi Seminar Kit yang Ideal untuk Perusahaan? (Checklist Lengkap)" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/isi-seminar-kit-perusahaan">Apa Saja Isi Seminar Kit yang Ideal untuk Perusahaan? (Checklist Lengkap)</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>01 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Apa Saja Isi Seminar Kit yang Ideal untuk Perusahaan? (Checklist Lengkap). Panduan checklist seminar kit custom, paket hemat hingga eksekutif bergaransi resmi.
+              </p>
+              <a href="/blog/isi-seminar-kit-perusahaan" class="btn-blog-read" aria-label="Baca selengkapnya artikel Apa Saja Isi Seminar Kit yang Ideal untuk Perusahaan? (Checklist Lengkap)">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-09-01 - Ukuran Binder A5: Standar Internasional dan Cara Pilih untuk Dokumen Seminar -> Dina Rahmawati -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/seminar-kit-lanyar-notebook-pulpen.webp" alt="Ukuran Binder A5: Standar Internasional dan Cara Pilih untuk Dokumen Seminar" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/ukuran-binder-a5-standar-internasional">Ukuran Binder A5: Standar Internasional dan Cara Pilih untuk Dokumen Seminar</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#dina-rahmawati" class="author-gold-link" itemprop="author">Dina Rahmawati</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>01 September 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Ukuran Binder A5: Standar Internasional dan Cara Pilih untuk Dokumen Seminar. Panduan lengkap ukuran binder a5 untuk kebutuhan souvenir & corporate gift bergaransi resmi.
+              </p>
+              <a href="/blog/ukuran-binder-a5-standar-internasional" class="btn-blog-read" aria-label="Baca selengkapnya artikel Ukuran Binder A5: Standar Internasional dan Cara Pilih untuk Dokumen Seminar">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-08-31 - Binder A5 vs B5 vs A4: Mana yang Cocok untuk Seminar Kit? -> Dina Rahmawati -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/seminar-kit-lanyar-notebook-pulpen.webp" alt="Binder A5 vs B5 vs A4: Mana yang Cocok untuk Seminar Kit?" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/binder-a5-b5-a4-untuk-seminar-kit">Binder A5 vs B5 vs A4: Mana yang Cocok untuk Seminar Kit?</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#dina-rahmawati" class="author-gold-link" itemprop="author">Dina Rahmawati</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>31 Agustus 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Binder A5 vs B5 vs A4: Mana yang Cocok untuk Seminar Kit? Panduan lengkap ukuran binder a5 dan b5, bahan cover kulit PU, dan tips souvenir seminar kit kantor.
+              </p>
+              <a href="/blog/binder-a5-b5-a4-untuk-seminar-kit" class="btn-blog-read" aria-label="Baca selengkapnya artikel Binder A5 vs B5 vs A4: Mana yang Cocok untuk Seminar Kit?">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-08-31 - Seminar Kit Malang Custom: Paket Lengkap untuk Seminar, Workshop, dan Pelatihan -> Natasya ZW -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/seminar-kit-custom.webp" alt="Seminar Kit Malang Custom: Paket Lengkap untuk Seminar, Workshop, dan Pelatihan" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/seminar-kit-malang-custom-paket-lengkap">Seminar Kit Malang Custom: Paket Lengkap untuk Seminar, Workshop, dan Pelatihan</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#natasya-zw" class="author-gold-link" itemprop="author">Natasya ZW</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>31 Agustus 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Seminar Kit Malang Custom: Paket Lengkap untuk Seminar, Workshop, dan Pelatihan. Panduan harga & souvenir corporate bergaransi PKP resmi.
+              </p>
+              <a href="/blog/seminar-kit-malang-custom-paket-lengkap" class="btn-blog-read" aria-label="Baca selengkapnya artikel Seminar Kit Malang Custom: Paket Lengkap untuk Seminar, Workshop, dan Pelatihan">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+          <!-- Card: 2026-08-31 - Ukuran Kalender Dinding Standar untuk Souvenir Perusahaan: Panduan Lengkap -> Herman Sulis -->
+          <div class="col-lg-4 col-md-6">
+            <article class="blog-dark-card" itemscope itemtype="https://schema.org/Article">
+              <div class="blog-card-img-wrap">
+                <img src="assets/img/index/merchandise-corporate.webp" alt="Ukuran Kalender Dinding Standar untuk Souvenir Perusahaan: Panduan Lengkap" width="400" height="220" loading="lazy" decoding="async" itemprop="image">
+              </div>
+              <h2 class="blog-card-heading" itemprop="headline">
+                <a href="/blog/ukuran-kalender-dinding-souvenir-perusahaan">Ukuran Kalender Dinding Standar untuk Souvenir Perusahaan: Panduan Lengkap</a>
+              </h2>
+              <ul class="blog-card-meta-list">
+                <li><i class="bi bi-person text-warning" aria-hidden="true"></i> <a href="/penulis#herman-sulis" class="author-gold-link" itemprop="author">Herman Sulis</a></li>
+                <li><i class="bi bi-clock" aria-hidden="true"></i> <span>31 Agustus 2026</span></li>
+              </ul>
+              <p class="blog-card-paragraph" itemprop="description">
+                Ukuran Kalender Dinding Standar untuk Souvenir Perusahaan: Panduan Lengkap. Ketahui ukuran kalender dinding A3, A2, 38x53 cm, bahan kertas, dan harga cetak custom pabrik.
+              </p>
+              <a href="/blog/ukuran-kalender-dinding-souvenir-perusahaan" class="btn-blog-read" aria-label="Baca selengkapnya artikel Ukuran Kalender Dinding Standar untuk Souvenir Perusahaan: Panduan Lengkap">
+                Baca Selengkapnya
+              </a>
+            </article>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- End Post List Section -->
+
+  </main>
+
+ <!-- ========== FOOTER ========== -->
+  <footer id="footer" class="footer dark-background">
+    <div class="container footer-top">
+      <div class="row gy-4">
+
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="/" class="logo d-flex align-items-center">
+            <img src="assets/img/logo-seminar-kits.webp" alt="Logo Seminarkits.id" width="160" height="40" decoding="sync">
+          </a>
+          <div class="footer-contact pt-3">
+            <p><strong>Seminarkits.id</strong></p>
+            <p>Perum Bulan Terang Utama, Kota Malang. Kodepos 65132</p>
+            <p>Gg. Tanjakan DLM XV No.50 B, RT.4/RW.8, Bukit Duri, Kec. Tebet, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12840</p>
+            <p class="mt-3"><strong>Telepon:</strong> <span>+62 812-5222-5479</span></p>
+            <p><strong>Email:</strong> <span>hi@lokasoka.com</span></p>
+          </div>
+          <div class="social-links d-flex mt-4">
+            <a href="/" aria-label="Facebook Seminarkits.id"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/seminar_kits" aria-label="Instagram Seminarkits.id"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.threads.com/@seminar_kits" aria-label="Threads Seminarkits.id"><i class="bi bi-threads"></i></a>
+            <a href="https://www.tiktok.com/@officialseminarkits" aria-label="TikTok Seminarkits.id TV"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Tautan Penting</h4>
+          <ul>
+            <li><a href="/">Beranda</a></li>
+            <li><a href="/tentang-kami">Tentang Kami</a></li>
+            <li><a href="/layanan">Layanan</a></li>
+            <li><a href="/katalog">Katalog</a></li>
+            <li><a href="/ketentuan-layanan">Ketentuan Layanan</a></li>
+            <li><a href="/kebijakan-privasi">Kebijakan Privasi</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Layanan Kami</h4>
+          <ul>
+            <li><a href="/produk/merchandise-perusahaan">Merchandise Perusahaan</a></li>
+            <li><a href="/produk/merchandise-pendidikan">Merchandise Pendidikan</a></li>
+            <li><a href="/produk/corporate-gift">Corporate Gift</a></li>
+            <li><a href="/souvenir-perusahaan">Souvenir Perusahaan</a></li>
+            <li><a href="/vendor-souvenir-kantor">Vendor Souvenir</a></li>
+            <li><a href="/minta-penawaran">Minta Penawaran</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Kategori</h4>
+          <ul>
+            <li><a href="/produk/seminar-kit">Seminar Kit</a></li>
+              <li><a href="/produk/souvenir">Souvenir</a></li>
+            <li><a href="/produk/merchandise">Merchandise</a></li>
+            <li><a href="/produk/corporate-gift">Corporate Gift</a></li>
+            <li><a href="/produk/hampers">Hampers</a></li>
+          </ul>
+        </div>
+
+                <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Area Multi-Kota</h4>
+          <ul>
+            <li><a href="/produk/seminar-kit-jakarta">Jakarta</a></li>
+            <li><a href="/produk/seminar-kit-surabaya">Surabaya</a></li>
+            <li><a href="/produk/seminar-kit-bandung">Bandung</a></li>
+            <li><a href="/produk/seminar-kit-jogja">Yogyakarta</a></li>
+            <li><a href="/produk/seminar-kit-semarang">Semarang</a></li>
+            <li><a href="/produk/seminar-kit-malang">Malang</a></li>
+            <li><a href="/produk/seminar-kit-denpasar">Denpasar (Bali)</a></li>
+            <li><a href="/produk/seminar-kit-makassar">Makassar</a></li>
+            <li><a href="/produk/seminar-kit-balikpapan">Balikpapan</a></li>
+            <li><a href="/produk/seminar-kit-samarinda">Samarinda</a></li>
+            <li><a href="/produk/seminar-kit-palembang">Palembang</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>&copy; <span>Hak Cipta</span> <strong class="px-1 sitename">Seminarkits.id</strong> <span>Seluruh Hak Dilindungi</span></p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/6281252225479" class="whatsapp-float d-flex align-items-center justify-content-center" target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp Seminarkits.id">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <!-- Scroll To Top -->
+  <a href="#header" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Kembali ke atas">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+  <script src="assets/vendor/aos/aos.js?v=20260323" defer></script>
+  <!-- Main JS -->
+  <script src="assets/js/main.js?v=20260323" defer></script>
+
+  <!-- Blog Search Filter Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const searchInput = document.getElementById('blogSearchInput');
+      const searchClear = document.getElementById('blogSearchClear');
+      const searchForm = document.getElementById('blogSearchForm');
+      const searchStatus = document.getElementById('blogSearchStatus');
+      const noResultsBox = document.getElementById('blogNoResults');
+      const noResultsQuery = document.getElementById('noResultsQuery');
+      const cardColumns = document.querySelectorAll('#post-list .row.gy-4 > div[class*="col-"]');
+
+      if (!searchInput || cardColumns.length === 0) return;
+
+      function performSearch() {
+        const rawQuery = searchInput.value.trim();
+        const query = rawQuery.toLowerCase();
+
+        if (rawQuery.length > 0) {
+          searchClear.style.display = 'flex';
+        } else {
+          searchClear.style.display = 'none';
+        }
+
+        if (query === '') {
+          cardColumns.forEach(function(col) {
+            col.style.display = '';
+          });
+          if (searchStatus) searchStatus.style.display = 'none';
+          if (noResultsBox) noResultsBox.style.display = 'none';
+          return;
+        }
+
+        let matchCount = 0;
+        cardColumns.forEach(function(col) {
+          const headingEl = col.querySelector('.blog-card-heading');
+          const descEl = col.querySelector('.blog-card-paragraph');
+          const title = headingEl ? headingEl.textContent.toLowerCase() : '';
+          const desc = descEl ? descEl.textContent.toLowerCase() : '';
+
+          if (title.indexOf(query) !== -1 || desc.indexOf(query) !== -1) {
+            col.style.display = '';
+            matchCount++;
+          } else {
+            col.style.display = 'none';
+          }
+        });
+
+        if (searchStatus) {
+          searchStatus.style.display = 'flex';
+          searchStatus.innerHTML = '<span class="status-badge"><i class="bi bi-funnel-fill text-warning me-1"></i> Menemukan <strong>' + matchCount + '</strong> artikel untuk "<strong>' + escapeHtml(rawQuery) + '</strong>"</span><button type="button" class="status-reset-link" onclick="clearBlogSearch()"><i class="bi bi-arrow-counterclockwise"></i> Tampilkan Semua</button>';
+        }
+
+        if (matchCount === 0) {
+          if (noResultsBox) {
+            noResultsBox.style.display = 'block';
+            if (noResultsQuery) noResultsQuery.textContent = rawQuery;
+          }
+        } else {
+          if (noResultsBox) noResultsBox.style.display = 'none';
+        }
+      }
+
+      function escapeHtml(str) {
+        return str.replace(/[&<>"']/g, function(m) {
+          return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' }[m];
+        });
+      }
+
+      window.clearBlogSearch = function() {
+        if (searchInput) {
+          searchInput.value = '';
+          performSearch();
+          searchInput.focus();
+        }
+      };
+
+      window.applyQuickSearch = function(tag) {
+        if (searchInput) {
+          searchInput.value = tag;
+          performSearch();
+          const target = document.getElementById('post-list');
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+      };
+
+      searchInput.addEventListener('input', performSearch);
+      searchClear.addEventListener('click', window.clearBlogSearch);
+      searchForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        performSearch();
+      });
+    });
+  </script>
+
+</body>
+</html>
